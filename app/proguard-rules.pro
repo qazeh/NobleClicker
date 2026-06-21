@@ -1,0 +1,3 @@
+-keep class androidx.** { *; }
+-keep class com.nobleclicker.** { *; }
+-keepattributes SourceFile,LineNumberTable
